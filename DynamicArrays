@@ -1,0 +1,12 @@
+Dynamic Arrays Study Practice
+
+Idea: Normal array = Stuck at the size you guve it (int a[10]);
+the idea is that a dynamic array GROWS when you add to it 
+
+Realloc ( basically taking everything from the array that cant fit everything and then putting it in a array thats twice as big, (copies the stuff from array1 and puts it in array2 (which is twice as big as array1))
+
+one malloc is called to get a single block of memory big enough for two things side by side (header struct then the actual array)
+    in da_push, if the dynamic array is empty, you declare a header using Header *h (after defining the header struct at the top with capacity and count) and you make a array by calling da_push(name_of_array, value to add) 
+    if the array is not empty in da_push, then when you call da_push, the function steps back to the header and doubles it by doing if  h->count >= h->capacity then h->capacity *= 2, then it calls realloc  which makes the array bigger and copies the old array into the new bigger array
+all of this is done in a do while(0) loop - this is because the macro should act as one single statement even though its a bunch of lines meaning the loop only runs once and never repeats so its not looping at all. 
+at the end, 
