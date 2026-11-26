@@ -1,0 +1,14 @@
+Malloc, free, Realloc 
+ask for mem allocation that is the size of the datatype yu want to store
+such as: malloc(sizeof(int)) --> could also be a struct
+at the end, free it:
+
+Example:
+(PointAtAnInt = (int *)malloc(sizeof(int)))
+#FREE IT AT THE END
+
+
+
+
+
+

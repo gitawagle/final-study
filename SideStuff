@@ -1,0 +1,3 @@
+ when writing code in a #define, its called a macro and this means you have to put \ at the end of the line so it tells the preprossessor to go to the next line (ex in da_push, that is a macro and you need to put a \ at the end of the line)
+macro = a block of code thats just pasted into where its called (the preprocessor does that)
+

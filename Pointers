@@ -1,0 +1,33 @@
+Pointers
+
+Overall - Pointers are a variable that holds a memory address
+
+The * means go to the adress and look inside (CONTENTS)
+The & means read the adress (MEMORY ADRESS) 
+
+EXAMPLE:
+
+int x = 27
+int *p = &x
+
+x = 27
+&x = 0x...
+p = 0x...
+*p = 27
+
+int *p is a pointer to an int
+*p in an expression means go to where p points (contents of p)
+
+you can also have pointers to pointers
+int x = 5
+int *p = &x 
+int **pp = &p
+**pp = 9
+now x would equal 9
+
+int *a, b  //a is a pointer to an int, b is an int
+in pointer math, p+1 on an int pointer would move 4 bytes and on a double pointer would move 8 bytes
+a[i] is the same as *(a+1)
+passing a pointer to a function allows a function to change the variable
+
+

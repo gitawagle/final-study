@@ -1,0 +1,2 @@
+Libraries - How to link the math library at compile time (special dash L for library then M for LibM - at the compile time 
+Basically how to use -lm

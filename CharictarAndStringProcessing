@@ -1,0 +1,11 @@
+String libraries that are standard that we can inckude for string functions 
+(In charictar and string processing section)
+ String tokenizer(Strtok) - give the line you want tokenized, then the seperator, as you loop through work token by token, call it again and give it a null.
+
+EX:
+Word = strtok(Line, Seperator);
+while(word!=null)
+    print(word)
+    word = strtok(null, seperators);
+ 
+

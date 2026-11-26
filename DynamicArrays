@@ -24,3 +24,12 @@ All of this is done in a do while(0) loop. This is because the macro
 should act as one single statement even though it's a bunch of lines.
 The loop only runs once and never repeats, so it's not really looping
 at all.
+
+All of this returns to the user a pointer to the data so they can access elements in the array like a normal array without having to take account for the piece of data that the first element (header) takes up. 
+
+after the realloc happens, old pointers may be invalid
+when you free stuff, you cant free nums, you have to free the header 
+(arr) = (void *)(h+1) has to come right after realloc because realloc may move the block but arr would still point to the old freed memory 
+to get the header from arr, you have to do Header *h = (Header *)arr-1; 
+you cast it before subtracting because the pointer moves in units of whatever type the pointer is. 
+the reason why you cant just free(nums) is because nums is a pointer to the middle of the memory block and free only works with the exact adress that malloc gives you. instead, you have to free((Header*)nums -1))

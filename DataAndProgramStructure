@@ -1,0 +1,17 @@
+Structured data and program structure
+How to create structs and compare the 2 styles
+Learn about how you can basically create a data type and reach into it and take elements (like read elements or assign values, you can create arrays  of these as well. 
+**Accessing an element from a struct (-> vs x.y) 
+Functions with return tyoes 
+
+x.y is when x is the struct
+x->y is when x is a pointer to the struct
+
+EX:
+Student s; 
+s.age = 20;
+
+Student *p = &s
+p->age = 21
+
+

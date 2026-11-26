@@ -1,0 +1,13 @@
+(Along with the C preprocessor) - Part of C programming tools
+
+Preprocessor does things like look at all the macros (Like #include, and #Define) and substitudes it in the code
+
+Compiler has a much bigger source code file to deal with
+    |
+    ---> Assembly code
+            |
+            ---> Assembler (Libraries <----)
+            |
+            Link editor (takes other external libraries and links them into it dynamically or statically)
+
+     
